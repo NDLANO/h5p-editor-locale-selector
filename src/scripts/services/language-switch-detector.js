@@ -37,8 +37,7 @@ export default class LanguageSwitchDetector {
       this.popupObserver = new MutationObserver((mutationsList, observer) => {
         const dialogRemoved = mutationsList.some((mutation) =>
           mutation.type === 'childList' &&
-          Array.from(mutation.removedNodes).some((node) => node === dialogBackground)
-        );
+          Array.from(mutation.removedNodes).some((node) => node === dialogBackground));
         if (!dialogRemoved) {
           return;
         }

@@ -17,8 +17,10 @@ const ALLOWED_TYPES = [TYPE_LANGUAGE, TYPE_COUNTRY];
 const DEFAULT_TYPE = TYPE_LANGUAGE;
 
 const DYNAMIC_PROPERTIES = [
-  'languageNameTranslatedEditor', 'languageNameTranslatedContent',
-  'countryNameTranslatedEditor', 'countryNameTranslatedContent',
+  'languageNameTranslatedEditor',
+  'languageNameTranslatedContent',
+  'countryNameTranslatedEditor',
+  'countryNameTranslatedContent',
 ];
 
 /** @constant {string} MANDATORY_PROPERTIES Values to always include. BCP47/ISO3166 for storing locale selection. */
